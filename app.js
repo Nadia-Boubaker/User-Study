@@ -30,7 +30,6 @@ const questions_reponses_generales = {
 
 // Questions évaluant chaque chemin d’explication
 const liste_question_possible = [
-    'Without adding paths or modifying the graph, the explanation path gives me enough information on why this course was recommended to me.',
     'This explanation path has irrelevant details, which make it overwhelming/difficult to understand.',
     'The topics mentioned in this explanation path are familiar to me.',
     'This explanation path seems aligned with my personal interests.'
